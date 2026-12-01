@@ -23,6 +23,25 @@
   privacy_policy: "/legal/guardsofthecastle_privacy_policy.html"
   terms: "/legal/guardsofthecastle_terms_and_conditions.html"
 
+- name: "Backyard Obby Run"
+  slug: "backyardobby"
+  kind: "game"
+  genre: "action"
+  released: 2026-12-01
+  thumb: "/img/backyardobby/thumb"
+  tagline: "Race Three Rivals Through 100 Obby Stages"
+  description: "Race three rivals through 100 obby stages on five islands. Earn double jump, dash, wall smash and glide, and outrun the chase at the end of every island."
+  icon: "/img/backyardobby/icon.webp"
+  icon_width: 512
+  icon_height: 512
+  color: "#E8467C"
+  schema_category: "GameApplication"
+  pricing_model: "free"
+  ios_url: null
+  android_url: null
+  playables_url: "https://www.youtube.com/playables/UgkxokLAAFZzxIrwvKW21aMmXPKQMJlv328J"
+  short_id: "OqQKJz7m9vc"
+
 - name: "Little Weather: Cozy Puzzle"
   slug: "littleweather"
   kind: "game"
