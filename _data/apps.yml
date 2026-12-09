@@ -23,6 +23,24 @@
   privacy_policy: "/legal/guardsofthecastle_privacy_policy.html"
   terms: "/legal/guardsofthecastle_terms_and_conditions.html"
 
+- name: "Dog Rescue Truck: Pet Care"
+  slug: "dogrescue"
+  kind: "game"
+  genre: "make"
+  released: 2026-12-09
+  thumb: "/img/dogrescue/thumb"
+  tagline: "Rescue, Wash and Dress Up Pets"
+  description: "Drive the rescue truck to save lost pets stuck in mud, boxes and trees. Give each one a bath, a name and an outfit, then fill your shelter."
+  icon: "/img/dogrescue/icon.webp"
+  icon_width: 512
+  icon_height: 512
+  color: "#E23B3B"
+  schema_category: "GameApplication"
+  pricing_model: "free"
+  ios_url: null
+  android_url: null
+  playables_url: "https://www.youtube.com/playables/Ugkx3Xk7QXGWjbWyQB_57zz1vW6Z6jQXUu0J"
+
 - name: "Night Falls: Dark Forest Survival"
   slug: "nightfalls"
   kind: "game"
