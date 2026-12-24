@@ -23,6 +23,24 @@
   privacy_policy: "/legal/guardsofthecastle_privacy_policy.html"
   terms: "/legal/guardsofthecastle_terms_and_conditions.html"
 
+- name: "Axolotl Pond: Virtual Pet Game"
+  slug: "axolotlpond"
+  kind: "game"
+  genre: "make"
+  released: 2026-12-24
+  thumb: "/img/axolotlpond/thumb"
+  tagline: "Raise, Dress Up and Race Axolotls"
+  description: "Raise baby axolotls in your own pond. Feed, pet and dress them up, hatch jelly eggs, find rare glowing colors and race them through flower canals."
+  icon: "/img/axolotlpond/icon.webp"
+  icon_width: 512
+  icon_height: 512
+  color: "#F26B9A"
+  schema_category: "GameApplication"
+  pricing_model: "free"
+  ios_url: null
+  android_url: null
+  playables_url: "https://www.youtube.com/playables/UgkxAniLWbH4OXRGnkQxcjX0BUtFi_mB2jDH"
+
 - name: "Party Crasher: Car Destruction Sandbox"
   slug: "partycrasher"
   kind: "game"
