@@ -23,6 +23,24 @@
   privacy_policy: "/legal/guardsofthecastle_privacy_policy.html"
   terms: "/legal/guardsofthecastle_terms_and_conditions.html"
 
+- name: "Sticker Maker: ASMR Peel & Stick"
+  slug: "stickermaker"
+  kind: "game"
+  genre: "make"
+  released: 2026-12-29
+  thumb: "/img/stickermaker/thumb"
+  tagline: "Make Stickers, Peel Them, Stick Them"
+  description: "Make your own puffy stickers. Trace, paint, stamp a face and cut it out, then peel it off. Pull holo, glitter or gold and decorate your stuff."
+  icon: "/img/stickermaker/icon.webp"
+  icon_width: 512
+  icon_height: 512
+  color: "#12806A"
+  schema_category: "GameApplication"
+  pricing_model: "free"
+  ios_url: null
+  android_url: null
+  playables_url: "https://www.youtube.com/playables/UgkxKO6YyjeB6zV2roQbgFWSBfzMG7ANtQAN"
+
 - name: "Monster Maker: Build and Play"
   slug: "monstermaker"
   kind: "game"
