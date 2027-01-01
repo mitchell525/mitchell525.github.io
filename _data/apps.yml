@@ -23,6 +23,24 @@
   privacy_policy: "/legal/guardsofthecastle_privacy_policy.html"
   terms: "/legal/guardsofthecastle_terms_and_conditions.html"
 
+- name: "Forest Rescue: Bow and Arrow"
+  slug: "forestrescue"
+  kind: "game"
+  genre: "action"
+  released: 2027-01-01
+  thumb: "/img/forestrescue/thumb"
+  tagline: "Grab the Jar and Run for Home"
+  description: "Grab the jars and run! The shadows wake up behind you, so fight your way home with your bow. Every glowing sprite you bring back becomes your pet."
+  icon: "/img/forestrescue/icon.webp"
+  icon_width: 512
+  icon_height: 512
+  color: "#7A3FB0"
+  schema_category: "GameApplication"
+  pricing_model: "free"
+  ios_url: null
+  android_url: null
+  playables_url: "https://www.youtube.com/playables/UgkxadlfTNU5l1wQt8_LpVDrynE1yTg5OCHE"
+
 - name: "+1 Sword Simulator: Escape the Dungeon"
   slug: "plusonesword"
   kind: "game"
